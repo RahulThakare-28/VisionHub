@@ -1,5 +1,8 @@
 rawdata/
+processeddata/
 notebooks/
 *note.txt
 
+__pycache__/
+*.pth
 
